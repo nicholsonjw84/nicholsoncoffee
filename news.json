@@ -1,0 +1,548 @@
+{
+ "edition": {
+  "id": "2026-12-06",
+  "date": "2026-12-06",
+  "title": "Week of 6 December 2026",
+  "intro": "A Northern Irish chain raises money to double in size, bean prices keep easing on a big Brazilian crop, and there are Christmas codes from UK roasters.",
+  "news": [
+   {
+    "t": "Bob & Berts secures £7.6m to double its café estate",
+    "region": "Northern Ireland",
+    "s": "The Northern Irish chain plans to roughly double to almost 60 sites over the next five years. Growth will mostly be in Great Britain, and nearly 100 possible locations have already been assessed. The new backing is led by Washington D.C.-based 57 Stars.",
+    "src": "News Letter / World Coffee Portal",
+    "d": "2026-11-25",
+    "url": "https://www.newsletter.co.uk/business/we-have-an-exciting-opportunity-northern-ireland-coffee-shop-chain-to-double-network-to-almost-60-sites-after-securing-ps76m-equity-investment-9372837"
+   },
+   {
+    "t": "EU deforestation rules reach coffee on 30 December",
+    "region": "Ireland",
+    "s": "From 30 December, the EU's deforestation regulation applies to coffee. The compliance paperwork falls on roasters and importers, not on cafés or home buyers. You may see the effect in bag prices, or in some origins becoming harder to find from Irish and EU roasters.",
+    "src": "Moonmoot Ireland café briefing",
+    "d": "2026-09-07",
+    "url": "https://moonmoot.com/briefings/ie/cafes"
+   },
+   {
+    "t": "Gail's posts record revenues but deeper losses",
+    "region": "UK",
+    "s": "The bakery-café chain says opening more sites drove record annual revenue. Losses widened, though, because staff, ingredient and energy costs rose, which reflects how tough UK hospitality is right now.",
+    "src": "World Coffee Portal",
+    "d": "2026-12-03",
+    "url": "https://www.worldcoffeeportal.com/news/sustained-expansion-drives-record-revenues-for-gails/"
+   },
+   {
+    "t": "Romania's 5 to go keeps growing, including in Ireland",
+    "region": "Ireland",
+    "s": "Southeast Europe's biggest coffee chain by number of outlets has three stores in Ireland since launching here in February 2026. It's aiming for 1,000 European stores by the end of 2027 with its value-focused model.",
+    "src": "World Coffee Portal",
+    "d": "2026-11-16",
+    "url": "https://www.worldcoffeeportal.com/news/the-week-in-coffee-9-15-november-2026/"
+   },
+   {
+    "t": "Wood Fired Coffee lands at Whole Foods Market UK",
+    "region": "UK",
+    "s": "The Australian fire-roasted coffee brand has won a UK retail listing with Whole Foods Market. It's one more import competing for space on UK specialty shelves.",
+    "src": "Tea & Coffee Trade Journal",
+    "d": "2026-11-30",
+    "url": "https://www.teaandcoffee.net/"
+   }
+  ],
+  "summary": {
+   "price": {
+    "value": "~264¢/lb",
+    "label": "Arabica futures (ICE), 2 December",
+    "note": "Down from about 280¢ in early November. The November monthly average was 22% below a year earlier."
+   },
+   "text": "Green coffee keeps getting cheaper as Brazil's big harvest reaches the market. Shop prices usually lag the futures market by months, so don't expect your bag price to drop right away.",
+   "points": [
+    {
+     "t": "Arabica hit a four-month low of $2.69/lb in mid-November as Brazilian stocks in ICE warehouses climbed to a 14-month high.",
+     "src": "Global Coffee Report",
+     "url": "https://www.gcrmag.com/arabica-coffee-prices-fall-to-four-month-low-on-improving-brazilian-supply-outlook"
+    },
+    {
+     "t": "Brazil's 2026 Arabica output is expected to rise about 35% to 48.2 million bags.",
+     "src": "Kalkine",
+     "url": "https://kalkine.com/news/consumer/arabica-coffee-slips-on-rising-stocks-starbucks-nasdaqsbux-and-restaurant-brands-nyseqsr"
+    },
+    {
+     "t": "Monthly Arabica averaged $7.05/kg in November, down 4.7% on October and 22% below November 2025.",
+     "src": "Business Quant",
+     "url": "https://businessquant.com/economic-data/cmdcoffee/"
+    },
+    {
+     "t": "In Europe, the EU has cleared Lavazza to take full control of IVS Group, Europe's second-largest vending operator, which could mean better coffee in office and station machines.",
+     "src": "Perfect Daily Grind",
+     "url": "https://perfectdailygrind.com/2026/12/coffee-news-recap-4-december-2026/"
+    }
+   ]
+  },
+  "reviews": [
+   {
+    "t": "Best espresso beans for home machines: Audley tops the list",
+    "s": "For home espresso, this UK guide picks Audley as its most forgiving bean: full-bodied and low in acid, with caramel and dark chocolate. Bobo is its pick for milk drinkers. That suits your Ninja's lattes and flat whites.",
+    "src": "The Coffee Twins (a roaster's own guide)",
+    "price": "£9.50 / 250g",
+    "url": "https://thecoffeetwins.com/best-coffee-beans-for-espresso-uk/"
+   },
+   {
+    "t": "UK espresso ranking: Square Mile Red Brick leads the blends",
+    "s": "This tested ranking names Square Mile Red Brick as the best espresso blend. It picks Rave Coffee's The Italian Job for budget espresso and Balance Rotate for single origin.",
+    "src": "Balance Journal",
+    "url": "https://balancejournal.co/food-drink/best-coffee-beans-for-espresso-uk"
+   },
+   {
+    "t": "Union Yayu Wild Forest: a fruity Ethiopian to try",
+    "s": "Coffee Nerds picks Union's Yayu Wild Forest as its best single origin: Ethiopian, bright and fruity. It's a good way to taste what you learned in the Africa & Arabia chapter.",
+    "src": "Coffee Nerds",
+    "url": "https://coffeenerds.co.uk/pages/best-coffee-beans-uk-2026"
+   },
+   {
+    "t": "Best value: Rave Signature Blend and Lavazza Qualità Oro",
+    "s": "Several UK roundups keep naming Rave's Signature Blend (from about £7.95) and Lavazza Qualità Oro as the best everyday value beans.",
+    "src": "Metro Insight / Brew Ready",
+    "url": "https://metroinsight.co.uk/best-coffee-beans-uk/"
+   }
+  ],
+  "offers": [
+   {
+    "shop": "Badger & Dodo",
+    "region": "Ireland",
+    "country": "Ireland",
+    "deal": "Christmas bundle deals: about 20–25% off gift bundles and the Christmas Blend. For example, the Pourover Bundle is down from €74.97 to €63.72.",
+    "code": "",
+    "ends": {
+     "date": "2026-12-24",
+     "label": "Christmas offer"
+    },
+    "ships": "Irish roaster, delivers nationwide",
+    "src": "Badger & Dodo (official)",
+    "url": "https://badgeranddodo.ie/"
+   },
+   {
+    "shop": "Wanted Coffee (Discount Coffee)",
+    "region": "Ireland",
+    "country": "Ireland",
+    "deal": "Buy 4 get 1 free on Wanted Ethiopian Djimmah beans (€13.99/kg). Free delivery over €60, next day if ordered by 3pm.",
+    "code": "",
+    "ends": null,
+    "ships": "Irish shop, delivers nationwide and to Northern Ireland",
+    "src": "Discount Coffee (official)",
+    "url": "https://discountcoffee.ie"
+   },
+   {
+    "shop": "Extract Coffee Roasters",
+    "region": "UK",
+    "deal": "Spend and save sitewide: £5 off £50+, £15 off £100+, £30 off £200+.",
+    "code": "CHRISTMAS2026",
+    "ends": {
+     "date": "2026-12-23T23:59:00Z",
+     "label": "Ends 23 Dec"
+    },
+    "src": "Extract Coffee (official)",
+    "url": "https://extractcoffee.co.uk/blog/christmas-gift-guide-2026/",
+    "country": "UK",
+    "ships": "From the UK, so import VAT may apply to Ireland"
+   },
+   {
+    "shop": "The Coffee Twins",
+    "region": "UK",
+    "deal": "10% off your first order. Order by mid-December for Christmas delivery.",
+    "code": "NEW10",
+    "ends": {
+     "date": "2026-12-15",
+     "label": "Christmas cut-off mid-Dec"
+    },
+    "src": "The Coffee Twins (official)",
+    "url": "https://thecoffeetwins.com/christmas-coffee/",
+    "country": "UK",
+    "ships": "From the UK, so import VAT may apply to Ireland"
+   },
+   {
+    "shop": "McDonald's McCafé (app)",
+    "region": "UK",
+    "deal": "Free regular McCafé coffee when you spend £1+ on food and drink.",
+    "code": "",
+    "ends": {
+     "date": "2026-12-08T23:59:00Z",
+     "label": "Ends 8 Dec"
+    },
+    "src": "hotukdeals",
+    "url": "https://www.hotukdeals.com/tag/coffee",
+    "country": "UK",
+    "ships": "In-store in UK McDonald's only"
+   },
+   {
+    "shop": "Ninja (SharkNinja UK)",
+    "region": "UK",
+    "deal": "Not a discount, but useful for gifts: main units ordered by 22 December can be returned until 31 January 2027.",
+    "code": "",
+    "ends": {
+     "date": "2026-12-22",
+     "label": "Order by 22 Dec"
+    },
+    "src": "SharkNinja UK",
+    "url": "https://www.sharkninja.co.uk/shop-by-brand/ninja?start=336&sz=16",
+    "country": "UK",
+    "ships": "UK store. Ninja Ireland has its own site."
+   },
+   {
+    "shop": "Coffee Friend",
+    "region": "EU",
+    "country": "Slovenia",
+    "deal": "Christmas sale: coffee beans up to 50% off (from €17.95/kg) and up to 55% off its Caprisette and Parallel coffees. An extra 5% off selected products with the code.",
+    "code": "GIFT26",
+    "ends": {
+     "date": "2026-12-24",
+     "label": "Christmas sale"
+    },
+    "ships": "EU shop, no customs to Ireland",
+    "src": "Coffee Friend (official)",
+    "url": "https://www.coffeefriend.eu/"
+   },
+   {
+    "shop": "Lobodis",
+    "region": "EU",
+    "country": "France",
+    "deal": "25% off the whole shop (coffee, tea, matcha). Its once-a-year promotion.",
+    "code": "",
+    "ends": {
+     "date": "2026-12-14T13:59:00Z",
+     "label": "Ends 14 Dec"
+    },
+    "ships": "French roaster. Check delivery to Ireland at checkout.",
+    "src": "Dealabs",
+    "url": "https://www.dealabs.com/bons-plans/25-de-reduction-sur-tout-le-site-du-torrefacteur-lobodis-cafe-the-lupin-infusion-matcha-lobodiscom-3477551"
+   },
+   {
+    "shop": "Garage Coffee Bros",
+    "region": "EU",
+    "country": "Italy",
+    "deal": "Specialty single origins from a Verona micro-roastery, in light or darker roasts. Free shipping to EU countries on orders over €99, dispatched within about 48 hours.",
+    "code": "",
+    "ends": null,
+    "ships": "Free EU delivery over €99",
+    "src": "Garage Coffee Bros (official)",
+    "url": "https://garagecoffeebros.com/collections/caffe/lavato"
+   },
+   {
+    "shop": "Chronic.",
+    "region": "Switzerland",
+    "country": "Switzerland",
+    "deal": "Geneva B Corp roaster with organic specialty coffees scored 82+. Subscribers get 10% off and early access to limited releases.",
+    "code": "",
+    "ends": null,
+    "ships": "Ships to Europe. Outside the EU, so import VAT may apply.",
+    "src": "Chronic. (official)",
+    "url": "https://chronic-coffee.com/"
+   },
+   {
+    "shop": "Pact Coffee",
+    "region": "UK",
+    "country": "England",
+    "deal": "25% off your first two subscription orders.",
+    "code": "subscribe25",
+    "ends": {
+     "label": "While it lasts"
+    },
+    "ships": "UK roaster; check delivery to Ireland",
+    "src": "Pact (official)",
+    "url": "https://www.pactcoffee.com"
+   },
+   {
+    "shop": "Coutume",
+    "region": "EU",
+    "country": "France",
+    "deal": "Welcome discount on your first order. Order by 21 December for Christmas.",
+    "code": "WELCOME10",
+    "ends": {
+     "date": "2026-12-21",
+     "label": "Christmas cut-off"
+    },
+    "ships": "Paris roaster, ships within the EU",
+    "src": "Coutume (official)",
+    "url": "https://www.coutumecafe.com"
+   },
+   {
+    "shop": "Hoppenworth & Ploch",
+    "region": "EU",
+    "country": "Germany",
+    "deal": "10% off filter coffees (Advent offer), plus a free gift on orders over €60.",
+    "code": "LIGHTROASTADVENT",
+    "ends": {
+     "date": "2026-12-24",
+     "label": "Advent offer"
+    },
+    "ships": "Frankfurt roaster, ships within the EU",
+    "src": "Hoppenworth & Ploch (official)",
+    "url": "https://www.hoppenworth-ploch.de"
+   },
+   {
+    "shop": "Clifton Coffee Roasters",
+    "region": "UK",
+    "country": "England",
+    "deal": "20% off coffee subscriptions, plus a Christmas promotion on site.",
+    "code": "",
+    "ends": {
+     "label": "While it lasts"
+    },
+    "ships": "Bristol roaster; post-Brexit import VAT may apply",
+    "src": "Clifton (official)",
+    "url": "https://cliftoncoffee.co.uk"
+   },
+   {
+    "shop": "North Star Coffee Roasters",
+    "region": "UK",
+    "country": "England",
+    "deal": "Bundles save 10%. Free UK shipping from £25.",
+    "code": "",
+    "ends": {
+     "label": "Ongoing"
+    },
+    "ships": "Leeds roaster; import VAT may apply to Ireland",
+    "src": "North Star (official)",
+    "url": "https://northstarroast.com"
+   },
+   {
+    "shop": "Volcano Coffee Works",
+    "region": "UK",
+    "country": "England",
+    "deal": "£49 gift box on sale, and free gifts on orders over £35.",
+    "code": "",
+    "ends": {
+     "date": "2026-12-24",
+     "label": "Christmas offer"
+    },
+    "ships": "London roaster; import VAT may apply to Ireland",
+    "src": "Volcano (official)",
+    "url": "https://volcanocoffeeworks.com"
+   },
+   {
+    "shop": "Two Chimps Coffee",
+    "region": "UK",
+    "country": "England",
+    "deal": "10% off when you sign up to their emails.",
+    "code": "",
+    "ends": {
+     "label": "Sign-up offer"
+    },
+    "ships": "UK roaster; import VAT may apply to Ireland",
+    "src": "Two Chimps (official)",
+    "url": "https://twochimpscoffee.com"
+   },
+   {
+    "shop": "Coffee Circle",
+    "region": "EU",
+    "country": "Germany",
+    "deal": "€30 off their Advent calendar.",
+    "code": "",
+    "ends": {
+     "date": "2026-12-24",
+     "label": "Advent offer"
+    },
+    "ships": "Berlin roaster, ships within the EU",
+    "src": "Coffee Circle (official)",
+    "url": "https://www.coffeecircle.com"
+   },
+   {
+    "shop": "Cafezal Specialty Coffee",
+    "region": "EU",
+    "country": "Italy",
+    "deal": "10% off your first order. Free shipping in Italy over €60.",
+    "code": "",
+    "ends": {
+     "label": "First-order offer"
+    },
+    "ships": "Milan roaster, ships within the EU",
+    "src": "Cafezal (official)",
+    "url": "https://www.cafezal.it"
+   },
+   {
+    "shop": "Nomad Coffee",
+    "region": "EU",
+    "country": "Spain",
+    "deal": "10% off when you sign up to their newsletter, plus a Christmas promotion.",
+    "code": "",
+    "ends": {
+     "label": "Sign-up offer"
+    },
+    "ships": "Barcelona roaster, ships within the EU",
+    "src": "Nomad (official)",
+    "url": "https://nomadcoffee.es"
+   },
+   {
+    "shop": "Right Side Coffee",
+    "region": "EU",
+    "country": "Spain",
+    "deal": "Free clay mug on orders over €150. Free shipping over €50.",
+    "code": "",
+    "ends": {
+     "date": "2026-12-24",
+     "label": "Christmas offer"
+    },
+    "ships": "Barcelona roaster, ships within the EU",
+    "src": "Right Side (official)",
+    "url": "https://rightsidecoffee.com"
+   },
+   {
+    "shop": "Syra Coffee",
+    "region": "EU",
+    "country": "Spain",
+    "deal": "Trilogía Espresso set reduced to €32.50.",
+    "code": "",
+    "ends": {
+     "label": "While it lasts"
+    },
+    "ships": "Barcelona roaster, ships within the EU",
+    "src": "Syra (official)",
+    "url": "https://syra.coffee"
+   },
+   {
+    "shop": "Elbgold",
+    "region": "EU",
+    "country": "Germany",
+    "deal": "Several coffees on offer. Order by 21 December for Christmas.",
+    "code": "",
+    "ends": {
+     "date": "2026-12-21",
+     "label": "Christmas cut-off"
+    },
+    "ships": "Hamburg roaster, ships within the EU",
+    "src": "Elbgold (official)",
+    "url": "https://elbgold.com"
+   },
+   {
+    "shop": "Gardelli",
+    "region": "EU",
+    "country": "Italy",
+    "deal": "5% off when you sign up to their newsletter. Free shipping on 4 bags.",
+    "code": "",
+    "ends": {
+     "label": "Sign-up offer"
+    },
+    "ships": "Forlì roaster, ships within the EU",
+    "src": "Gardelli (official)",
+    "url": "https://shop.gardellicoffee.com"
+   },
+   {
+    "shop": "Sakona Coffee Roasters",
+    "region": "EU",
+    "country": "Spain",
+    "deal": "10% off your first order when you sign up to their newsletter, and 10% off subscriptions.",
+    "code": "",
+    "ends": {
+     "label": "Sign-up offer"
+    },
+    "ships": "San Sebastián roaster, ships within the EU",
+    "src": "Sakona (official)",
+    "url": "https://www.sakonacoffee.com"
+   },
+   {
+    "shop": "Röststätte",
+    "region": "EU",
+    "country": "Germany",
+    "deal": "€5 off your next order when you sign up to their newsletter.",
+    "code": "",
+    "ends": {
+     "label": "Sign-up offer"
+    },
+    "ships": "Berlin roaster, ships within the EU",
+    "src": "Röststätte (official)",
+    "url": "https://www.roeststaette.com"
+   },
+   {
+    "shop": "Loutsa Torréfacteur",
+    "region": "EU",
+    "country": "France",
+    "deal": "10% off when you sign up to their newsletter.",
+    "code": "",
+    "ends": {
+     "label": "Sign-up offer"
+    },
+    "ships": "French roaster, ships within the EU",
+    "src": "Loutsa (official)",
+    "url": "https://www.loutsa.fr"
+   },
+   {
+    "shop": "Kaffemik",
+    "region": "EU",
+    "country": "Austria",
+    "deal": "10% off with a coffee subscription.",
+    "code": "",
+    "ends": {
+     "label": "Ongoing"
+    },
+    "ships": "Vienna roaster, ships within the EU",
+    "src": "Kaffemik (official)",
+    "url": "https://www.kaffemik.at"
+   },
+   {
+    "shop": "Bugan Coffee Lab",
+    "region": "EU",
+    "country": "Italy",
+    "deal": "Discounted coffee subscriptions.",
+    "code": "",
+    "ends": {
+     "label": "Ongoing"
+    },
+    "ships": "Bergamo roaster, ships within the EU",
+    "src": "Bugan (official)",
+    "url": "https://www.bugancoffeelab.com"
+   },
+   {
+    "shop": "Risteriet",
+    "region": "EU",
+    "country": "Denmark",
+    "deal": "Sale section (Tilbud) on the webshop.",
+    "code": "",
+    "ends": {
+     "label": "While it lasts"
+    },
+    "ships": "Copenhagen roaster, ships within the EU",
+    "src": "Risteriet (official)",
+    "url": "https://risteriet.dk"
+   },
+   {
+    "shop": "Kontra Coffee",
+    "region": "EU",
+    "country": "Denmark",
+    "deal": "Campaign prices on Profitec GO and MOVE espresso machines.",
+    "code": "",
+    "ends": {
+     "label": "While it lasts"
+    },
+    "ships": "Copenhagen roaster, ships within the EU",
+    "src": "Kontra (official)",
+    "url": "https://www.kontracoffee.com"
+   },
+   {
+    "shop": "Nightjar Coffee Roasters",
+    "region": "Middle East",
+    "country": "UAE",
+    "deal": "15% off for new customers.",
+    "code": "FIRSTUP15",
+    "ends": {
+     "label": "New customers"
+    },
+    "ships": "Dubai roaster; outside the EU, so customs and import VAT may apply",
+    "src": "Nightjar (official)",
+    "url": "https://nightjar.coffee"
+   },
+   {
+    "shop": "Bean There Coffee Company",
+    "region": "Africa",
+    "country": "South Africa",
+    "deal": "Some coffees 25% off; subscriptions save 10%.",
+    "code": "",
+    "ends": {
+     "label": "While it lasts"
+    },
+    "ships": "South African roaster; outside the EU, so customs and import VAT may apply",
+    "src": "Bean There (official)",
+    "url": "https://www.beanthere.co.za"
+   }
+  ],
+  "note": "I couldn't find any verified Ireland-specific coffee offers this week. Next edition I'll check Irish roasters such as Bewley's, 3fe, Badger & Dodo and Imbibe directly.",
+  "dealsNote": "Checked 10 December: about 190 roaster websites across Ireland, the UK, Europe, Turkey, the Middle East, Asia and Africa. Only real discounts and codes are listed. UK prices may add import VAT for Ireland; anything from outside the EU may add customs and import VAT."
+ },
+ "archive": []
+}
